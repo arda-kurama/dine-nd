@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-17T11:30:56.142395",
-  "date": "Thursday, December 17, 2026",
+  "last_updated": "2026-12-18T10:57:57.844826",
+  "date": "Friday, December 18, 2026",
   "dining_halls": {
     "Holy Cross College Dining Hall": 3,
     "North Dining Hall": 3,
-    "Saint Mary's Dining Hall": 3,
-    "South Dining Hall": 3
+    "Saint Mary's Dining Hall": 2,
+    "South Dining Hall": 0
   }
 }
